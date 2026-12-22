@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Namamasko Po - from zach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="topbar container">
+    <div class="brand">Online Pamasko ni Zach <span>2026</span></div>
+    <div class="switch" role="group" aria-label="Theme">
+      <button type="button" data-theme="pasko" aria-pressed="true">Christmas</button>
+      <button type="button" data-theme="bagongtaon" aria-pressed="false">New Year</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">MERRY CHRISTMAS AND HAPPY NEW YEAR!</p>
+      <h1>Namamasko po, <em>Ninong/Ninang/Ate/Kuya</em></h1>
+      <p class="lead">Hello po, I'm Zach! Thank you for all the love and kindness you've shown me this year. If you have an aguinaldo for me, it would be a big help and would make me very happy, hehe.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#aguinaldo">Send aguinaldo</a>
+        <a class="btn ghost" href="#newyear">Happy New Year</a>
+      </div>
+
+      <div class="countdown">
+        <p id="count-label">Christmas in</p>
+        <div id="count-grid" class="count-grid">
+          <div><strong id="d">0</strong><small>days</small></div>
+          <div><strong id="h">0</strong><small>hours</small></div>
+          <div><strong id="m">0</strong><small>minutes</small></div>
+          <div><strong id="s">0</strong><small>seconds</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="aguinaldo" class="container reveal">
+      <div class="card">
+        <h2>Send your aguinaldo</h2>
+        <p class="muted">Please choose an app, then scan the QR code. Tap the QR code to enlarge it.</p>
+
+        <div class="tabs">
+          <input type="radio" name="bank" id="tab-maribank" checked>
+          <input type="radio" name="bank" id="tab-maya">
+          <input type="radio" name="bank" id="tab-gotyme">
+
+          <div class="tab-buttons">
+            <label for="tab-maribank">Maribank</label>
+            <label for="tab-maya">Maya</label>
+            <label for="tab-gotyme">GoTyme</label>
+          </div>
+
+          <div class="panel panel-maribank">
+            <button type="button" class="qr-box" aria-label="Enlarge Maribank QR"><img src="0f6f503f-840a-486c-abef-80b77f8d0884.jpg" alt="Maribank QR code"></button>
+            <div class="info">
+              <div class="row"><small>Account name</small><strong>ZACH SAGOSO</strong></div>
+              <div class="row"><small>Account number</small><strong class="number">11647932685</strong></div>
+              <button type="button" class="btn primary copy">Copy number</button>
+              <a class="btn outline" href="0f6f503f-840a-486c-abef-80b77f8d0884.jpg" download="Zach-Maribank-QR.jpg">Save QR</a>
+            </div>
+          </div>
+
+          <div class="panel panel-maya">
+            <button type="button" class="qr-box" aria-label="Enlarge Maya QR"><img src="8757b598-ed62-48a1-b74d-d1080ad98c3b.jpg" alt="Maya QR code"></button>
+            <div class="info">
+              <div class="row"><small>Account name</small><strong>ZACH SAGOSO</strong></div>
+              <div class="row"><small>Account number</small><strong class="number">09700777043</strong></div>
+              <button type="button" class="btn primary copy">Copy number</button>
+              <a class="btn outline" href="8757b598-ed62-48a1-b74d-d1080ad98c3b.jpg" download="Zach-Maya-QR.jpg">Save QR</a>
+            </div>
+          </div>
+
+          <div class="panel panel-gotyme">
+            <button type="button" class="qr-box" aria-label="Enlarge GoTyme QR"><img src="4acb5bd4-8015-46ea-a702-9f1b89050fc1.jpg" alt="GoTyme QR code"></button>
+            <div class="info">
+              <div class="row"><small>Account name</small><strong>ZACH SAGOSO</strong></div>
+              <div class="row"><small>Account number</small><strong class="number">011893624422</strong></div>
+              <button type="button" class="btn primary copy">Copy number</button>
+              <a class="btn outline" href="4acb5bd4-8015-46ea-a702-9f1b89050fc1.jpg" download="Zach-GoTyme-QR.jpg">Save QR</a>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" id="sent" class="btn outline wide">I've sent it</button>
+        <p class="muted center">Thank you so much, Ninong/Ninang/Ate/Kuya! May you be blessed this Christmas and in the New Year.</p>
+      </div>
+    </section>
+
+    <section class="container reveal">
+      <div class="glass center">
+        <p class="eyebrow">I have a gift for you too</p>
+        <button type="button" id="gift" aria-label="Open the gift">🎁</button>
+        <p id="wish" class="lead" aria-live="polite">I-tap po ang regalo.</p>
+      </div>
+    </section>
+
+    <section id="newyear" class="container reveal">
+      <div class="glass center">
+        <p class="eyebrow">Bagong Taon</p>
+        <h2>Happy New Year 2027!</h2>
+        <p class="lead">May your whole year be full of health, joy and blessings. Thank you again!</p>
+        <button type="button" id="boom" class="btn primary">Tap to activate Fireworks</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>Maligayang Pasko at Manigong Bagong Taon po!</p>
+    <p>Gawa with love ni <strong>ZACH</strong></p>
+  </footer>
+
+  <dialog id="zoom" aria-label="QR code">
+    <img alt="">
+    <form method="dialog"><button class="btn primary wide">Isara</button></form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
